@@ -1,4 +1,4 @@
-megahack geode 9.2.3 source code get the .geode file at releases
+megahack geode 9.2.3 source code get the .geode file at [Releases](../../releases)
 how to use:
 1. download "absolllute.megahack.geode" from releases
 2. put it in your geode mod folder, launch geometry dash open the geode menu and press restart
